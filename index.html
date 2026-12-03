@@ -7,24 +7,21 @@
 <title>Painel pessoal</title>
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
-  min-height: 100vh;
   padding: 25px 18px;
+  min-height: 100vh;
   font-family: Arial, sans-serif;
   background: #102D50;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  color: #173D61;
 }
 
 .container {
   width: 100%;
-  max-width: 430px;
+  max-width: 460px;
+  margin: auto;
 }
 
 .header {
@@ -32,7 +29,7 @@ body {
   align-items: center;
   gap: 13px;
   color: white;
-  margin-bottom: 28px;
+  margin: 12px 0 28px;
 }
 
 .logo {
@@ -40,42 +37,40 @@ body {
   height: 48px;
   border-radius: 14px;
   background: #24496C;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  place-items: center;
   font-size: 25px;
 }
 
 .header-title {
-  font-size: 18px;
+  font-size: 19px;
   font-weight: bold;
 }
 
 .header-subtitle {
   color: #B8CCDE;
   font-size: 12px;
-  margin-top: 4px;
+  margin-top: 5px;
 }
 
 .card {
   background: white;
   border-radius: 22px;
-  padding: 28px 23px;
+  padding: 26px 23px;
   box-shadow: 0 12px 35px #00172E55;
 }
 
-.name-label {
+.greeting {
   color: #718397;
   font-size: 14px;
 }
 
 h1 {
-  color: #173D61;
   font-size: 25px;
-  margin: 8px 0 28px;
+  margin: 7px 0 25px;
 }
 
-.section-label {
+.value-label {
   color: #647B90;
   font-size: 15px;
 }
@@ -84,21 +79,22 @@ h1 {
   color: #176EAA;
   font-size: 48px;
   font-weight: bold;
-  margin: 12px 0 22px;
+  margin: 13px 0;
   white-space: nowrap;
+}
+
+.description {
+  color: #8193A3;
+  font-size: 12px;
 }
 
 .divider {
   height: 1px;
   background: #E4EAF0;
-  margin: 22px 0;
+  margin: 25px 0;
 }
 
 .movement-title {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #173D61;
   font-size: 17px;
   font-weight: bold;
   margin-bottom: 13px;
@@ -113,66 +109,118 @@ h1 {
   line-height: 1.6;
 }
 
-.notice {
-  font-size: 12px;
-  color: #8193A3;
-  line-height: 1.5;
-  margin-top: 18px;
-  text-align: center;
+.section-title {
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  margin: 28px 0 15px;
 }
 
-.footer {
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.tile {
+  background: #24496C;
+  color: white;
+  border-radius: 17px;
+  padding: 21px 16px;
+  min-height: 115px;
+}
+
+.tile-icon {
+  font-size: 27px;
+  margin-bottom: 13px;
+}
+
+.tile-name {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.tile-description {
+  color: #C4D6E7;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.notice {
+  color: #C4D6E7;
+  font-size: 11px;
+  line-height: 1.5;
   text-align: center;
-  color: #B8CCDE;
-  font-size: 12px;
-  margin-top: 24px;
+  margin: 25px 8px 10px;
 }
 </style>
 </head>
 
 <body>
-
 <div class="container">
 
-  <div class="header">
+  <header class="header">
     <div class="logo">▣</div>
     <div>
       <div class="header-title">Painel pessoal</div>
       <div class="header-subtitle">Consulta de valores</div>
     </div>
-  </div>
+  </header>
 
-  <div class="card">
-
-    <div class="name-label">Titular</div>
+  <main class="card">
+    <div class="greeting">Olá,</div>
     <h1>Maria das Graças</h1>
 
-    <div class="section-label">Valor de referência</div>
+    <div class="value-label">Valor de referência</div>
     <div class="amount">R$ 119,90</div>
+    <div class="description">Valor informativo deste painel</div>
 
     <div class="divider"></div>
 
-    <div class="movement-title">
-      <span>▤</span>
-      Movimentações
-    </div>
-
+    <div class="movement-title">Movimentações</div>
     <div class="movement">
       Nenhuma nova entrada financeira foi informada neste painel.
     </div>
+  </main>
 
-    <div class="notice">
-      Painel pessoal informativo. Os valores não representam
-      saldo bancário verificado. Para consultar a conta real,
-      utilize o aplicativo oficial do banco.
+  <div class="section-title">Informações</div>
+
+  <div class="grid">
+
+    <div class="tile">
+      <div class="tile-icon">⇄</div>
+      <div class="tile-name">PIX</div>
+      <div class="tile-description">Informações pessoais</div>
+    </div>
+
+    <div class="tile">
+      <div class="tile-icon">▤</div>
+      <div class="tile-name">Pagamentos</div>
+      <div class="tile-description">Consultar registros</div>
+    </div>
+
+    <div class="tile">
+      <div class="tile-icon">▣</div>
+      <div class="tile-name">Cartões</div>
+      <div class="tile-description">Informações pessoais</div>
+    </div>
+
+    <div class="tile">
+      <div class="tile-icon">▥</div>
+      <div class="tile-name">Investimentos</div>
+      <div class="tile-description">Informações gerais</div>
     </div>
 
   </div>
 
-  <div class="footer">
-    Informação pessoal
+  <div class="notice">
+    Painel pessoal informativo. Não representa um aplicativo
+    bancário nem substitui o extrato oficial da instituição financeira.
   </div>
 
+</div>
+</body>
+</html>
 </div>
 
 </body>
