@@ -1,1 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel pessoal</title>
 
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #102f52, #2878b5);
+}
+
+.cartao {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  border-radius: 24px;
+  padding: 40px 25px;
+  text-align: center;
+  box-shadow: 0 15px 40px #00172e55;
+}
+
+.topo {
+  color: #64809a;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 35px;
+}
+
+h1 {
+  color: #173d61;
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  color: #8193a3;
+  font-size: 16px;
+  margin-bottom: 42px;
+}
+
+.rotulo {
+  color: #647b90;
+  font-size: 18px;
+}
+
+.valor {
+  color: #176eaa;
+  font-size: 50px;
+  font-weight: bold;
+  margin: 20px 0 30px;
+}
+
+.aviso {
+  background: #edf5fb;
+  border-radius: 14px;
+  padding: 18px;
+  color: #526d84;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.rodape {
+  color: #9aa8b4;
+  font-size: 12px;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+<div class="cartao">
+
+  <div class="topo">PAINEL PESSOAL</div>
+
+  <h1>Maria das Graças</h1>
+
+  <div class="subtitulo">
+    Consulta de valores
+  </div>
+
+  <div class="rotulo">
+    Valor de referência
+  </div>
+
+  <div class="valor">
+    R$ 119,90
+  </div>
+
+  <div class="aviso">
+    Este é um painel informativo pessoal.
+    Para consultar seu saldo bancário real,
+    utilize o aplicativo oficial do seu banco.
+  </div>
+
+  <div class="rodape">
+    Informação pessoal
+  </div>
+
+</div>
+</body>
+</html>
