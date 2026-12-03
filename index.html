@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102D50">
 <title>Painel pessoal</title>
 
 <style>
@@ -13,101 +14,166 @@
 body {
   margin: 0;
   min-height: 100vh;
+  padding: 25px 18px;
+  font-family: Arial, sans-serif;
+  background: #102D50;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 20px;
-  font-family: Arial, sans-serif;
-  background: linear-gradient(135deg, #102f52, #2878b5);
 }
 
-.cartao {
+.container {
   width: 100%;
   max-width: 430px;
-  background: white;
-  border-radius: 24px;
-  padding: 40px 25px;
-  text-align: center;
-  box-shadow: 0 15px 40px #00172e55;
 }
 
-.topo {
-  color: #64809a;
+.header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: white;
+  margin-bottom: 28px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #24496C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.header-subtitle {
+  color: #B8CCDE;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.card {
+  background: white;
+  border-radius: 22px;
+  padding: 28px 23px;
+  box-shadow: 0 12px 35px #00172E55;
+}
+
+.name-label {
+  color: #718397;
   font-size: 14px;
-  letter-spacing: 2px;
-  margin-bottom: 35px;
 }
 
 h1 {
-  color: #173d61;
-  font-size: 27px;
-  margin-bottom: 10px;
+  color: #173D61;
+  font-size: 25px;
+  margin: 8px 0 28px;
 }
 
-.subtitulo {
-  color: #8193a3;
-  font-size: 16px;
-  margin-bottom: 42px;
+.section-label {
+  color: #647B90;
+  font-size: 15px;
 }
 
-.rotulo {
-  color: #647b90;
-  font-size: 18px;
-}
-
-.valor {
-  color: #176eaa;
-  font-size: 50px;
+.amount {
+  color: #176EAA;
+  font-size: 48px;
   font-weight: bold;
-  margin: 20px 0 30px;
+  margin: 12px 0 22px;
+  white-space: nowrap;
 }
 
-.aviso {
-  background: #edf5fb;
-  border-radius: 14px;
-  padding: 18px;
-  color: #526d84;
+.divider {
+  height: 1px;
+  background: #E4EAF0;
+  margin: 22px 0;
+}
+
+.movement-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #173D61;
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 13px;
+}
+
+.movement {
+  background: #EDF5FB;
+  border-radius: 13px;
+  padding: 17px;
+  color: #526D84;
   font-size: 14px;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
-.rodape {
-  color: #9aa8b4;
+.notice {
   font-size: 12px;
-  margin-top: 30px;
+  color: #8193A3;
+  line-height: 1.5;
+  margin-top: 18px;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  color: #B8CCDE;
+  font-size: 12px;
+  margin-top: 24px;
 }
 </style>
 </head>
 
 <body>
-<div class="cartao">
 
-  <div class="topo">PAINEL PESSOAL</div>
+<div class="container">
 
-  <h1>Maria das Graças</h1>
-
-  <div class="subtitulo">
-    Consulta de valores
+  <div class="header">
+    <div class="logo">▣</div>
+    <div>
+      <div class="header-title">Painel pessoal</div>
+      <div class="header-subtitle">Consulta de valores</div>
+    </div>
   </div>
 
-  <div class="rotulo">
-    Valor de referência
+  <div class="card">
+
+    <div class="name-label">Titular</div>
+    <h1>Maria das Graças</h1>
+
+    <div class="section-label">Valor de referência</div>
+    <div class="amount">R$ 119,90</div>
+
+    <div class="divider"></div>
+
+    <div class="movement-title">
+      <span>▤</span>
+      Movimentações
+    </div>
+
+    <div class="movement">
+      Nenhuma nova entrada financeira foi informada neste painel.
+    </div>
+
+    <div class="notice">
+      Painel pessoal informativo. Os valores não representam
+      saldo bancário verificado. Para consultar a conta real,
+      utilize o aplicativo oficial do banco.
+    </div>
+
   </div>
 
-  <div class="valor">
-    R$ 119,90
-  </div>
-
-  <div class="aviso">
-    Este é um painel informativo pessoal.
-    Para consultar seu saldo bancário real,
-    utilize o aplicativo oficial do seu banco.
-  </div>
-
-  <div class="rodape">
+  <div class="footer">
     Informação pessoal
   </div>
 
 </div>
+
 </body>
 </html>
